@@ -1,14 +1,28 @@
+import Header from "../../components/layout/Header";
+import ActivityCard from "../../components/activity/ActivityCard";
 
 export default function Home() {
   return (
     <main className="min-h-screen bg-sky-50 p-6">
-      <h1 className="text-4xl font-bold text-sky-700">
-        🌞 Good Morning!
-      </h1>
+      <Header childName="Anaya" />
 
-      <p className="mt-2 text-gray-600">
-        Ready for today's learning adventure?
-      </p>
+      <ActivityCard
+        emoji="📖"
+        title="English"
+        description="Practice letters A-Z"
+      />
+
+      <ActivityCard
+        emoji="🔢"
+        title="Numbers"
+        description="Count from 1 to 20"
+      />
+
+      <ActivityCard
+        emoji="🎨"
+        title="Colouring"
+        description="Colour your favourite animal"
+      />
     </main>
   );
 }
